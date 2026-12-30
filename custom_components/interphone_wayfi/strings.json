@@ -1,0 +1,31 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Way-Fi Plus door phone",
+        "description": "Preferably use a second account, invited from the main one, so the phone that receives calls keeps its own.",
+        "data": {
+          "account": "Way-Fi Plus account (e-mail)",
+          "password": "Password",
+          "host": "Monitor IP address"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Reconnect the account",
+        "description": "The Way-Fi Plus account is no longer accepted. Enter its password again.",
+        "data": {
+          "password": "Password"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Account or password refused.",
+      "cloud_error": "The Fermax cloud did not provide the video key. See the log.",
+      "cannot_connect": "The monitor sent no picture. Check its IP address; see the log."
+    },
+    "abort": {
+      "already_configured": "This door phone is already configured.",
+      "reauth_successful": "Account reconnected."
+    }
+  }
+}

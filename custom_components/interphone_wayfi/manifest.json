@@ -1,0 +1,13 @@
+{
+  "domain": "interphone_wayfi",
+  "name": "Interphone Way-Fi Plus (caméra)",
+  "codeowners": ["@JoC-HA"],
+  "config_flow": true,
+  "dependencies": ["ffmpeg"],
+  "documentation": "https://github.com/JoC-HA/interphone-wayfi-ha",
+  "integration_type": "device",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/JoC-HA/interphone-wayfi-ha/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}

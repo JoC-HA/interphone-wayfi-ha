@@ -1,0 +1,31 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Interphone Way-Fi Plus",
+        "description": "Utilisez de préférence un second compte, invité depuis le compte principal : le téléphone qui reçoit les appels garde ainsi le sien.",
+        "data": {
+          "account": "Compte Way-Fi Plus (e-mail)",
+          "password": "Mot de passe",
+          "host": "Adresse IP du moniteur"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Reconnecter le compte",
+        "description": "Le compte Way-Fi Plus n'est plus accepté. Saisissez de nouveau son mot de passe.",
+        "data": {
+          "password": "Mot de passe"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Compte ou mot de passe refusé.",
+      "cloud_error": "Le service en ligne Fermax n'a pas fourni la clé vidéo. Détail dans le journal.",
+      "cannot_connect": "Le moniteur n'a pas envoyé d'image. Vérifiez son adresse IP ; détail dans le journal."
+    },
+    "abort": {
+      "already_configured": "Cet interphone est déjà configuré.",
+      "reauth_successful": "Compte reconnecté."
+    }
+  }
+}
